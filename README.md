@@ -6,14 +6,13 @@ Each project focuses on applying Java concepts to practical, real-world scenario
 
 Objectives
 
-Understand and implement the four pillars of OOP.
+  ->  Understand and implement the four pillars of OOP.
 
-Practice Java fundamentals and advanced concepts.
+  ->  Practice Java fundamentals and advanced concepts.
 
-Build scenario-based console applications.
+  ->  Build scenario-based console applications.
 
-Improve code reusability, modularity, and maintainability.
+  ->  Improve code reusability, modularity, and maintainability.
 
-Strengthen logical thinking and programming skills.
+  ->  Strengthen logical thinking and programming skills.
 
-Concepts Covered
